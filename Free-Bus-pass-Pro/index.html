@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Bus Pass</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Old Age Free Bus</h1>
+    </header>
+    <div class="main-container">
+      <img src="bus-pass.jpeg" />
+      <div class="enquiry-form">
+        <label>
+          <input type="checkbox" id="seatAvailable" />IS Seat Available?</label
+        ><br /><br />
+        <label>
+          <input type="checkbox" id="ageAbove50" />IS Your Age Above 50?</label
+        ><br /><br />
+        <label> <input type="checkbox" id="hadAdhar" />Had Adhar Card? </label
+        ><br /><br />
+        <button id="checkStatus">Check</button>
+        <p id="status"></p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
